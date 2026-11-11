@@ -68,12 +68,12 @@ Environment
   JEVLENS_TIMEOUT_MS, JEVLENS_MAX_RECORDS
 
 MCP registration (any MCP-capable agent):
-  { "mcpServers": { "jevlens": { "command": "npx", "args": ["-y", "jevlens", "mcp"],
+  { "mcpServers": { "jevlens": { "command": "npx", "args": ["-y", "@a742987/jevlens", "mcp"],
     "env": { "TYPESAFE_API_KEY": "..." } } } }
 
 CLM-8B (self-hosted, TypeSafe-compatible):
   clm-serve &                                       # CLM listens on 127.0.0.1:8700
-  { "mcpServers": { "jevlens": { "command": "npx", "args": ["-y", "jevlens", "mcp", "--provider", "clm"] } } }
+  { "mcpServers": { "jevlens": { "command": "npx", "args": ["-y", "@a742987/jevlens", "mcp", "--provider", "clm"] } } }
 `;
 
 function toNumber(value: string | undefined): number | undefined {

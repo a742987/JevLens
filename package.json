@@ -1,6 +1,6 @@
 {
   "name": "@a742987/jevlens",
-  "version": "0.1.1",
+  "version": "1.0.0",
   "description": "Jev decision visualisation and debugging panel for coding agents. MCP server + local web timeline, confidence alerts and trace export.",
   "keywords": [
     "jev",
@@ -35,11 +35,12 @@
     "dist",
     "ui",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "clean": "rm -rf dist",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
     "test": "node --test --test-timeout=20000 \"test/*.test.ts\"",
     "typecheck": "tsc -p tsconfig.dev.json",
     "check": "npm run typecheck && npm run build && npm test",

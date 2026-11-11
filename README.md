@@ -4,6 +4,8 @@
 
 **中文** · [English](https://github.com/a742987/JevLens/blob/main/README_EN.md) · [日本語](https://github.com/a742987/JevLens/blob/main/README_JP.md)
 
+> **项目状态：已封存。** v1.0.0 是最终版本：功能完整、测试全部通过，仓库已归档，不再进行新的开发。详见 [CHANGELOG](https://github.com/a742987/JevLens/blob/main/CHANGELOG.md)。
+
 JevLens 是一个本地 MCP 服务器，外加一个查看 [TypeSafe Jev](https://typesafe.ai) 决策的网页面板。它不做决策，不做工具路由，也不碰你 Agent 的上下文。它包住每一次 `systemOne` 调用，把完整的 state、问题、答案、概率分布、置信度与延迟写入一个只追加的 JSONL 文件，并呈现为一条时间线，让你能分辨某个古怪的 Agent 行为究竟出自 Jev 的判断，还是出自 LLM 的生成。
 
 面向单人、副业项目、没有运维预算的开发者：
@@ -392,9 +394,9 @@ npm publish --access public   # prepublishOnly runs a clean build, the type chec
 | 提供预设问题库或 linter | 只展示*你的*问题实际返回了什么 |
 | 企业级审计与合规 | 本地文件，无账号，无配额 |
 
-v0.1 同样不在范围内：数据库、索引、查询语言、鉴权、多租户、WebSocket 推送、自动改代码、决策链编排。
+同样不在范围内（直至最终版 v1.0.0）：数据库、索引、查询语言、鉴权、多租户、WebSocket 推送、自动改代码、决策链编排。
 
-与同一定位相符的后续方向：决策链可视化（把相关的调用串成一棵树）、写入前的本地 PII 掩码、导出运行的只读分享，以及与 Jev 问题质量 linter 更紧密的联动。
+与同一定位相符的参考方向（项目已封存，不再实现）：决策链可视化（把相关的调用串成一棵树）、写入前的本地 PII 掩码、导出运行的只读分享，以及与 Jev 问题质量 linter 更紧密的联动。
 
 ## 许可证
 

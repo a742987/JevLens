@@ -4,6 +4,8 @@
 
 [中文](https://github.com/a742987/JevLens/blob/main/README.md) · **English** · [日本語](https://github.com/a742987/JevLens/blob/main/README_JP.md)
 
+> **Project status: sealed.** v1.0.0 is the final release: feature-complete, fully tested, and the repository is archived. No further development is planned. See the [CHANGELOG](https://github.com/a742987/JevLens/blob/main/CHANGELOG.md).
+
 JevLens is a local MCP server plus a web panel for [TypeSafe Jev](https://typesafe.ai) decisions. It does not make decisions, does not route tools, and does not touch your agent's context. It wraps each `systemOne` call, records the full state, questions, answers, probability distribution, confidence and latency to an append-only JSONL file, and shows you a timeline so you can tell whether a weird agent behaviour came from Jev's judgement or from the LLM's generation.
 
 Built for one-person, side-project, no-ops-budget developers:
@@ -399,9 +401,9 @@ npm publish --access public   # prepublishOnly runs a clean build, the type chec
 | Ship a preset question bank or linter | Shows what *your* questions actually returned |
 | Enterprise audit and compliance | Local files, no accounts, no quotas |
 
-Also out of scope for v0.1: databases, indexes, query languages, auth, multi-tenancy, WebSocket push, automatic code changes, decision-chain orchestration.
+Also out of scope (through the final v1.0.0): databases, indexes, query languages, auth, multi-tenancy, WebSocket push, automatic code changes, decision-chain orchestration.
 
-Later directions that fit the same positioning: decision-chain visualisation (linking related calls into a tree), local PII masking before the write, read-only sharing of an exported run, and a tighter loop with a Jev question-quality linter.
+Directions that fit the same positioning, recorded for reference only — the sealed project will not implement them: decision-chain visualisation (linking related calls into a tree), local PII masking before the write, read-only sharing of an exported run, and a tighter loop with a Jev question-quality linter.
 
 ## License
 
